@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Web Page</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        .box {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .box {
+                background-color: lightgreen;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        This box changes color on small screens.
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Append, Remove, Modify Elements</title>
+</head>
+<body>
+
+    <h1>DOM Manipulation Example</h1>
+
+    <input type="text" id="itemText" placeholder="Enter item">
+    <button onclick="addItem()">Add</button>
+    <button onclick="removeItem()">Remove Last</button>
+    <button onclick="modifyItem()">Modify First</button>
+
+    <ul id="list">
+        <li>Item 1</li>
+    </ul>
+
+    <script>
+        function addItem() {
+            let text = document.getElementById("itemText").value;
+            if (text === "") {
+                alert("Enter some text first!");
+                return;
+            }
+            let li = document.createElement

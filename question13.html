@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Defined Function & Scope</title>
+</head>
+<body>
+
+    <h1>JavaScript Functions and Scope</h1>
+
+    <button onclick="calculate()">Click to Calculate</button>
+
+    <p id="result"></p>
+
+    <script>
+        // user-defined function
+        function calculate() {
+            var a = 10;       // function scope
+            let b = 20;       // block scope
+            const c = 30;     // block scope (constant)
+
+            let sum = a + b + c;
+
+            document.getElementById("result").innerHTML =
+                "Value of var a = " + a + "<br>" +
+                "Value of let b = " + b + "<br>" +
+                "Value of const c = " + c + "<br><br>" +
+                "Sum = " + sum;
+        }
+    </script>
+
+</body>
+</html>

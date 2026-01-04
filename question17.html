@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Listeners Example</title>
+
+    <style>
+        #box {
+            width: 300px;
+            height: 150px;
+            background-color: lightblue;
+            text-align: center;
+            line-height: 150px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Event Listener Demo</h1>
+
+    <button id="btn">Click Me</button>
+    <div id="box">Hover or Press a Key</div>
+
+    <script>
+        let btn = document.getElementById("btn");
+        let box = document.getElementById("box");
+
+        // Mouse click event
+        btn.addEventListener("click", function () {
+            alert("Button was clicked!");
+        });
+
+        // Mouse over event
+        box.addEventListener("mouseover", function () {
+            box.innerHTML = "Mouse Over!";
+        });
+
+        // Mouse out event
+        box.addEventListener("mouseout", function () {
+            box.innerHTML = "Hover or Press a Key";
+        });
+
+        // Keyboard event
+        document.addEventListener("keydown", function (event) {
+            box.innerHTML = "Key Pressed: " + event.key;
+        });
+    </script>
+
+</body>
+</html>
